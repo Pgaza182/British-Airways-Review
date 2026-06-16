@@ -1,0 +1,9 @@
+# Tableau temp files
+~*.twb
+*.twbr
+*.tps
+*.twbx
+*.hyper
+*.tde
+*.tds
+*.tdsx
